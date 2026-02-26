@@ -28,7 +28,7 @@ export const OnboardingInput = forwardRef<
         <div className='relative'>
           <input
             ref={ref}
-            className={`w-full px-4 py-3 rounded-lg bg-card border border-border text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-0 focus:bg-card/80 transition-all duration-200 input-focus ${
+            className={`w-full h-15 px-4 py-3 rounded-[18px] bg-transparent border border-white/60 text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-0 transition-all duration-200 input-focus ${
               rightAction ? 'pr-12' : ''
             } ${className} ${sohne.className}`}
             {...props}

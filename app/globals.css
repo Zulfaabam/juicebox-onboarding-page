@@ -51,7 +51,6 @@
   --input: #1a1f3a;
   --ring: #cdaaff;
 
-  /* Gradient colors for hexagon */
   --gradient-start: #0ea5e9;
   --gradient-mid: #cdaaff;
   --gradient-end: #ec4899;
@@ -77,10 +76,6 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
 }
 
 @layer base {

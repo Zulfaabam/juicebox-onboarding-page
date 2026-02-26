@@ -71,7 +71,7 @@ export function OnboardingButton({
   const buttonRef = useRef<HTMLButtonElement>(null)
 
   const baseClasses =
-    'w-full py-3 px-4 rounded-[19px] transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed'
+    'w-full h-15 py-3 px-4 rounded-[19px] transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed'
 
   const variants = {
     primary: 'bg-primary text-primary-foreground hover:bg-primary/90',
